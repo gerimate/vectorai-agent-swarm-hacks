@@ -37,7 +37,7 @@ We're running a bigger community hackathon in September. Fully virtual, on our D
 
 - **Build window:** September 4–25, 2026
 - **Registration opens:** August 17
-- **Format:** 100% online, hosted on Discord
+- **Format:** 100% online, hosted on Discord - [join here](https://discord.gg/432A2M63Py)
 - **Prize:** $10,000, one winner takes all
 
 Full rules, theme, and judging criteria drop when registration opens, the Discord is where it'll be posted first.
