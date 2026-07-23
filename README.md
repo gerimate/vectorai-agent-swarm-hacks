@@ -157,12 +157,6 @@ Both run client-side in the SDK (see Known Issues) — expected behavior, not a 
 
 ---
 
-## What's Next: $10K Virtual Hackathon in September
-
-We're running a bigger community hackathon in September — fully virtual, on our Discord, with a **$10,000 grand prize** (single winner, no runner-ups). Nothing's officially announced yet, so details and exact dates are still being finalized, but if you build something you're proud of this weekend, it's worth staying in the loop: the Discord is the first place we'll post when it goes live.
-
----
-
 ## Where to Get Help
 
 - **Siam:** on-site all day, technical questions, live demos, and submission sanity-checks. Find them at the Actian booth.
