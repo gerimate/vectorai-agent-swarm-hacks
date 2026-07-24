@@ -31,13 +31,15 @@ Find Siam at the Actian booth if you want a second pair of eyes before you submi
 
 ## What's Next: $10K Virtual Hackathon in September
 
-We're running a bigger community hackathon in September. Fully virtual, on our Discord, with a $10,000 grand prize (single winner, no runner-ups).
+We're running a bigger community hackathon in September. Fully virtual, on our Discord, with a $10,000 grand prize (single winner, no runner-ups). 
+
+**Join us on Discord [here](https://discord.gg/432A2M63Py) to be eligible for the hackathon.**
 
 ![VectorAI DB Virtual Hackathon in September](vectoraidb-virtual-hackathon.png)
 
 - **Build window:** September 4–25, 2026
 - **Registration opens:** August 17
-- **Format:** 100% online, hosted on Discord - [join here](https://discord.gg/432A2M63Py)
+- **Format:** 100% online, hosted on Discord
 - **Prize:** $10,000, one winner takes all
 
 Full rules, theme, and judging criteria drop when registration opens, the Discord is where it'll be posted first.
